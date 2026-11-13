@@ -1,0 +1,29 @@
+# ---- 打包产物（体积大，走 Release 发，不进仓库） ----
+dist/
+dist_trial/
+_build/
+build/
+*.spec
+
+# ---- 历史备份快照 ----
+backup/
+
+# ---- 临时与测试产物 ----
+_*_tmp/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ---- 编辑器 / IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- 系统文件 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- 本地工具数据（跨会话记忆库，与本项目无关） ----
+.dsh-meow/
